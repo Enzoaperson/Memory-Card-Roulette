@@ -1,10 +1,12 @@
 # Memory Card Roulette
 
+Github Link: https://github.com/Enzoaperson/Memory-Card-Roulette
+
+School Github mirror link: https://github.com/EnzoNeuschwanger/memorycardroulette.git
+
 Bitbucket link: https://eneuschw@bitbucket.org/cs322/memory-card-roulette.git
 
-Github mirror link: https://github.com/EnzoNeuschwanger/memorycardroulette.git
-
-Canvas video link (I couldn't figure out how to link to the video, so it's included in both the repo and the canvas submission).
+Demo video: https://youtu.be/IprJWs5PErU
 
 This video is also included in the repo in as Demo Video.mp4
 
